@@ -1,6 +1,8 @@
 ## 你好，我是 ikunabc
 
-我用 Python 做科研工具，主要关注**仿真数据可视化**和 **AI 辅助写作**。
+我喜欢用 Python 解决科研里的小麻烦，比如每换一批数据就要重新调图，或者改一章报告却得重新生成整篇草稿。
+
+我希望把重复操作交给程序，把时间留给分析数据和推敲结论。
 
 ### [COMSOL → Origin](https://github.com/ikunabc/COMSOL-Origin-Pipeline) · 批量绘图
 
