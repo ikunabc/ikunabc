@@ -1,0 +1,15 @@
+## 你好，我是 ikunabc
+
+我用 Python 做科研工具，主要关注**仿真数据可视化**和 **AI 辅助写作**。
+
+### [COMSOL → Origin](https://github.com/ikunabc/COMSOL-Origin-Pipeline) · 批量绘图
+
+从已求解的 COMSOL 模型或 CSV 文件读取数据，在 Origin 中按统一样式批量绘图。导出图片时也会保存 Origin 工程，方便后续调整曲线和标注。
+
+[下载 Windows 版](https://github.com/ikunabc/COMSOL-Origin-Pipeline/releases/latest) · [设置绘图参数](https://github.com/ikunabc/COMSOL-Origin-Pipeline/blob/main/docs/SETTINGS_UI.md)
+
+### [SkillForge](https://github.com/ikunabc/skillforge) · 文档生成与检查
+
+根据任务追问缺失的信息，分章生成草稿，再检查重复内容、格式和未填的占位符。可以只重写有问题的章节，最后导出为 Markdown、Word 或 PowerPoint。
+
+[命令行快速开始](https://github.com/ikunabc/skillforge#快速开始cli) · [数字电路汇报示例](https://github.com/ikunabc/skillforge#ppt-示例)
