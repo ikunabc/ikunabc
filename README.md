@@ -17,7 +17,7 @@
 [命令行快速开始](https://github.com/ikunabc/skillforge#快速开始cli) · [数字电路汇报示例](https://github.com/ikunabc/skillforge#ppt-示例)
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Skrepy0/HomePage/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)"srcset="https://raw.githubusercontent.com/Skrepy0/HomePage/output/github-contribution-grid-snake.svg">
-<img src="https://raw.githubusercontent.com/Skrepy0/HomePage/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ikunabc/ikunabc/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)"srcset="https://raw.githubusercontent.com/ikunabc/ikunabc/output/github-contribution-grid-snake.svg">
+<img src="https://raw.githubusercontent.com/ikunabc/ikunabc/output/github-contribution-grid-snake-dark.svg" />
 </picture>
